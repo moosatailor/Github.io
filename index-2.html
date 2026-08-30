@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Moose Tailor - Tailoring, dressmaking, ethnic wear, evening gowns and men's alterations in Phoenix.">
+<title>Moose Tailor | Phoenix</title>
+<style>
+:root{
+  --gold:#d6ad5a; --gold2:#f2d58b; --black:#0d0b09; --cream:#f8f2e5;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,serif;background:var(--black);color:var(--cream)}
+a{color:inherit;text-decoration:none}
+.hero{
+  min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;
+  padding:70px 20px;position:relative;overflow:hidden;
+  background:radial-gradient(circle at 50% 25%,#3a2b16 0,#17120c 42%,#090807 75%);
+}
+.hero:before{
+  content:"";position:absolute;inset:18px;border:1px solid rgba(214,173,90,.45);
+  pointer-events:none;
+}
+.card{max-width:900px;position:relative;z-index:1}
+.logo{width:min(520px,85vw);max-height:240px;object-fit:contain;border-radius:10px;box-shadow:0 10px 50px #000}
+.kicker{letter-spacing:5px;color:var(--gold2);font-size:14px;margin:28px 0 12px;text-transform:uppercase}
+h1{font-size:clamp(42px,8vw,82px);margin:0;color:var(--gold2);font-weight:500}
+.tag{font-size:clamp(20px,3vw,28px);margin:14px 0 30px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{padding:14px 24px;border:1px solid var(--gold);border-radius:30px;font-family:Arial,sans-serif;font-weight:bold}
+.btn.primary{background:var(--gold);color:#111}
+section{padding:75px 20px;max-width:1100px;margin:auto}
+.title{text-align:center;color:var(--gold2);font-size:38px;margin:0 0 12px}
+.sub{text-align:center;color:#d7cdbb;max-width:680px;margin:0 auto 38px;font-family:Arial,sans-serif;line-height:1.6}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.service{padding:28px;border:1px solid rgba(214,173,90,.35);background:#15110d;border-radius:14px;text-align:center}
+.icon{font-size:38px;margin-bottom:12px}
+.service h3{color:var(--gold2);margin:8px 0;font-size:22px}
+.service p{font-family:Arial,sans-serif;color:#cfc5b4;line-height:1.5}
+.about{background:#11100e;max-width:none}
+.about-inner{max-width:900px;margin:auto;text-align:center}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.box{padding:28px;background:#15110d;border:1px solid rgba(214,173,90,.35);border-radius:14px}
+.box h3{color:var(--gold2);margin-top:0}
+.box p{font-family:Arial,sans-serif;line-height:1.7;color:#ded5c7}
+footer{text-align:center;padding:30px 20px;border-top:1px solid #342a1b;color:#a99d8b;font-family:Arial,sans-serif;font-size:14px}
+@media(max-width:700px){.contact{grid-template-columns:1fr}.hero:before{inset:10px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="card">
+    <img class="logo" src="business-card.jpg" alt="Moose Tailor business card">
+    <div class="kicker">Tailoring • Dressmaking • Alterations • Ethnic Wear</div>
+    <h1>Moose Tailor</h1>
+    <p class="tag">Beautiful stitching. Perfect fit. Made for you.</p>
+    <div class="btns">
+      <a class="btn primary" href="tel:0619802703">Call Mohammed</a>
+      <a class="btn" href="https://wa.me/27619802703" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn" href="#services">Our Services</a>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <h2 class="title">Our Specialities</h2>
+  <p class="sub">Custom tailoring and alterations for special occasions, everyday wear and elegant ethnic fashion.</p>
+  <div class="services">
+    <div class="service"><div class="icon">👗</div><h3>Street Blouses</h3><p>Custom-fitted blouses made to suit your style.</p></div>
+    <div class="service"><div class="icon">✨</div><h3>Lehenga Blouses</h3><p>Beautiful blouse designs and finishing for your lehenga.</p></div>
+    <div class="service"><div class="icon">🧵</div><h3>Dressmaking</h3><p>Made-to-measure dresses with careful attention to fit.</p></div>
+    <div class="service"><div class="icon">🌸</div><h3>Ethnic Wear</h3><p>Traditional and modern ethnic garments tailored for you.</p></div>
+    <div class="service"><div class="icon">👰</div><h3>Evening Gowns</h3><p>Elegant gowns for weddings, functions and special evenings.</p></div>
+    <div class="service"><div class="icon">🤵</div><h3>Men's Alterations</h3><p>Professional alterations for a clean, comfortable fit.</p></div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="about-inner">
+    <h2 class="title">Made to Fit You</h2>
+    <p class="sub">At Moose Tailor, every garment is treated with care. From a perfectly fitted blouse to an elegant evening gown or men's alteration, our goal is simple: quality stitching and a fit you can feel confident in.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="title">Visit Moose Tailor</h2>
+  <p class="sub">Come in for your tailoring, dressmaking or alteration requirements.</p>
+  <div class="contact">
+    <div class="box">
+      <h3>📍 Address</h3>
+      <p>46A Grove End Drive<br>Unit 17<br>Phoenix<br>South Africa</p>
+    </div>
+    <div class="box">
+      <h3>📞 Contact</h3>
+      <p>
+        Mohammed: <a href="tel:0619802703">061 980 2703</a><br>
+        Mohammed: <a href="tel:0827912105">082 791 2105</a><br>
+        Rashid: <a href="tel:0840283475">084 028 3475</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Moose Tailor • Phoenix • Tailoring & Dressmaking
+</footer>
+</body>
+</html>
